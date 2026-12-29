@@ -1,9 +1,9 @@
 # The Sharp Price of Interval Adaptation in Prediction with Expert Advice
 
-[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/sharp-interval-regret.html) | [DOI](https://doi.org/10.5281/zenodo.25760159)
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/sharp-interval-regret.html) | [DOI](https://doi.org/10.5281/zenodo.25770173)
 
-What does optimal long-run performance cost on shorter intervals in prediction with expert advice?
+What is the sharp cost of competing with the best expert on every interval while retaining optimal regret over the full horizon?
 
-For N experts, one anytime forecaster attains a sharp leading constant simultaneously across intervals of length h ending at time t in the regime where log(Nt/h) diverges but is small compared with h. With two experts the leading price on short intervals is √(h log(t/h)). A joint variance calculation gives the transition to the many-expert regime without adding two separate worst-case penalties. A matching lower bound holds for each prescribed length under an order-optimal global regret guarantee. In the same moderate regime the algorithm adapts to every geometric discount, with effective length given by the sum of squared weights.
+For two experts and losses in the unit interval, the leading regret on an interval of length h ending at time t is √(h log(t/h)) when log(t/h) diverges more slowly than h. With more experts, a joint variance bound captures the transition between the cost of locating the interval and that of identifying the best expert. One anytime algorithm also handles geometric discounts in this regime. This version extends the analysis to comparators that switch experts and to slowly varying weights, including regimes where regret grows linearly.
 
-Keywords: prediction with expert advice, strongly adaptive regret, interval regret, discounted regret, minimax constants
+Keywords: prediction with expert advice, strongly adaptive regret, interval regret, tracking regret, discounted regret
